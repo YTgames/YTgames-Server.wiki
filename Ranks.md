@@ -3,6 +3,22 @@
 
 # Gangster
 
+## Advantages
+### Items & Inventory
+* set two Freebuild homes
+* [Gangster Kit](https://github.com/YTgames/Kits/wiki/Gangster)
+### Fun
+* Put an Item on your Head **/hat**
+* Write colored Signs
+## Prefix & Suffix
+Green
+
+## Inheritance
+[Player](http://github.com/YTgames/Ranks/wiki/Player)
+
+## Getting Rank
+Playe 6 hours on our YTgames.minecraft.to Minecraft server.
+
 
 # Elite
 
