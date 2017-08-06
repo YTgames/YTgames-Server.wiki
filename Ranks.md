@@ -1,5 +1,7 @@
 # Player
 
+This is your default Rank. You can play a time or pay to get other Ranks.
+
 
 # Gangster
 
