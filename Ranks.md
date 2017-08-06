@@ -17,7 +17,7 @@ Green
 [Player](http://github.com/YTgames/Ranks/wiki/Player)
 
 ## Getting Rank
-Playe 6 hours on our YTgames.minecraft.to Minecraft server.
+Play 6 hours on our YTgames.minecraft.to Minecraft server.
 
 
 # Elite
