@@ -38,7 +38,7 @@ Blue
 [Gangster](http://github.com/YTgames/YTgames-Server/wiki/Ranks#gangster)
 
 ## Getting Rank
-Player 24 hours on our YTgames.minecraft.to Minecraft server.
+Play 24 hours on our YTgames.minecraft.to Minecraft server.
 
 
 # Ultra
