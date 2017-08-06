@@ -18,7 +18,7 @@ Green
 [Player](http://github.com/YTgames/Ranks/wiki/Player)
 
 ## Getting Rank
-Play 6 hours on our YTgames.minecraft.to Minecraft server.
+Play 6 hours on our **YTgames.minecraft.to** Minecraft server.
 
 
 # Elite
@@ -39,7 +39,7 @@ Blue
 [Gangster](http://github.com/YTgames/YTgames-Server/wiki/Ranks#gangster)
 
 ## Getting Rank
-Play 24 hours on our YTgames.minecraft.to Minecraft server.
+Play 24 hours on our **YTgames.minecraft.to** Minecraft server.
 
 
 # Ultra
