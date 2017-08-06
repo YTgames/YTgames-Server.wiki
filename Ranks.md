@@ -4,8 +4,9 @@
 # Gangster
 
 ## Advantages
+### Movement
+* Set two Freebuild homes
 ### Items & Inventory
-* set two Freebuild homes
 * [Gangster Kit](https://github.com/YTgames/Kits/wiki/Gangster)
 ### Fun
 * Put an Item on your Head **/hat**
