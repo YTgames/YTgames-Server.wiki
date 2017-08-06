@@ -14,12 +14,12 @@
 * Open a virtual Workbench **/wb**
 * Search a Crafting recipe **/recipe <item>**
 ### Items & Inventory
-* [Elite Kit](https://github.com/YTgames/YTgames-Server/wiki/Kits#Elite)
+* [Elite Kit](https://github.com/YTgames/YTgames-Server/wiki/Kits#elite)
 ## Prefix & Suffix
 Blue
 
 ## Inheritance
-[Gangster](http://github.com/YTgames/YTgames-Server/wiki/Ranks#Gangster)
+[Gangster](http://github.com/YTgames/YTgames-Server/wiki/Ranks#gangster)
 
 ## Getting Rank
 Player 24 hours on our YTgames.minecraft.to Minecraft server.
