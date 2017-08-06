@@ -1,1 +1,1 @@
-Welcome to the YTgames-Server wiki!
+Welcome to the wiki of our YTgames.minecraft.to Minecraft server. Here you can find information about the [kits](https://github.com/YTgames/YTgames-Server/wiki/Kits), [play modes](https://github.com/YTgames/YTgames-Server/wiki/Play-modes) and [ranks](https://github.com/YTgames/YTgames-Server/wiki/Home/Ranks)
