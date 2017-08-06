@@ -14,8 +14,8 @@
 * Open a virtual Workbench **/wb**
 * Search a Crafting recipe **/recipe <item>**
 ### Items & Inventory
-**Kits**
-* [Elite](https://github.com/YTgames/YTgames-Server/wiki/Kits#Elite)
+***Kits**
+** [Elite](https://github.com/YTgames/YTgames-Server/wiki/Kits#Elite)
 ## Prefix & Suffix
 Blue
 
