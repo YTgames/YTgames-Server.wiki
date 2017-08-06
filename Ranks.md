@@ -15,7 +15,7 @@
 Green
 
 ## Inheritance
-[Player](http://github.com/YTgames/Ranks/wiki/Player)
+[Player](http://github.com/YTgames/YTgames-Server/Ranks/wiki/Ranks#player)
 
 ## Getting Rank
 Play 6 hours on our **YTgames.minecraft.to** Minecraft server.
